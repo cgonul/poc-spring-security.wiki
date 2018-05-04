@@ -25,5 +25,6 @@ There are a couple of methods in which you can configure different behaviors.
 * isFullyAuthenticated Returns true if the user is not an anonymous or a remember-me user.
 * isRememberMe Returns true if the current principal is a remember-me user.
 
+[Spring Security Authorization Documents](https://docs.spring.io/spring-security/site/docs/4.0.4.RELEASE/reference/htmlsingle/#authorization)
 
 
