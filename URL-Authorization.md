@@ -7,7 +7,7 @@ For example, delete operation requires a different authorization. You can config
 protected void configure(HttpSecurity http) throws Exception { 
     http
       .authorizeRequests().anyRequest().authenticated()
-      ..antMatchers("/delete/**").hasAuthority("ADMIN")
+      .antMatchers("/delete/**").hasAuthority("ADMIN")
       .and().formLogin()
       .and().httpBasic();
 }
