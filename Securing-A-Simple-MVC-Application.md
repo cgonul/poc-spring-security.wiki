@@ -11,7 +11,7 @@ security.basic.path=/**
 
 With this configuration, you can acquire a basic HTTP authentication. 
 
-If you are not using spring boot and you want to secure a simple MVC application you need to these dependencies first :
+If you are not using spring boot and you want to secure a simple MVC application you need to add these dependencies first :
 
 ```
 <dependency>
@@ -26,7 +26,7 @@ If you are not using spring boot and you want to secure a simple MVC application
 </dependency>
 ```
 
-After adding these dependencies you can configure an in-memory authentication in the code base with this kind of code.
+After adding these dependencies you can configure an in-memory authentication in the code base with this code.
 
 ```
 @EnableWebSecurity
