@@ -2,7 +2,7 @@ Authentication and authorization are two different things. After extending WebSe
 
 For example, delete operation requires a different authorization. You can configure this behavior with the following code.
 
-````java
+```java
 @Override
 protected void configure(HttpSecurity http) throws Exception { 
     http
@@ -11,7 +11,7 @@ protected void configure(HttpSecurity http) throws Exception {
       .and().formLogin()
       .and().httpBasic();
 }
-````
+```
 The above code snippet says that any request should be authenticated first which means you need to have a valid user name and password first. After that if you want to do a delete operation, you need to be authenticated with an ADMIN role.
 
 There are a couple of methods in which you can configure different behaviors.
