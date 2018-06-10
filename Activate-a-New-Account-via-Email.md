@@ -307,7 +307,7 @@ While doing registration we will store the users as enabled false and send a reg
             return new ModelAndView("registrationPage", "user", user);
         }
         return new ModelAndView("loginPage");
-}
+    }
 
 ```
 
