@@ -287,7 +287,7 @@ public class LssUserDetailsService implements UserDetailsService {
 
 }
 ```
-org.springframework.security.core.userdetails.User class is a standard spring security class. This class is provided by spring security and includes everything you need wnen defining your own users like if a user is enabled or if the account is locked vs.
+org.springframework.security.core.userdetails.User class is a standard spring security class. This class is provided by spring security and includes everything you need when defining your own users, for example, if a user is enabled or if the account is locked vs.
 
 
 While doing registration we will store the users as enabled false and send a registration email with this code.
