@@ -3,3 +3,4 @@
  - [URL Authorization](https://github.com/cgonul/poc-spring-security/wiki/URL-Authorization)
  - [Building A Login Form](https://github.com/cgonul/poc-spring-security/wiki/Building-A-Login-Form)
  - [Implementing Logout](https://github.com/cgonul/poc-spring-security/wiki/Implementing-Logout)
+ - [A Breakpoint For Debugging Spring Security Issues](https://github.com/cgonul/poc-spring-security/wiki/A-Breakpoint-For-Debugging-Spring-Security-Issues)
