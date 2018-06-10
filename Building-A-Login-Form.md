@@ -10,4 +10,4 @@ protected void configure(HttpSecurity http) throws Exception {
       .and().httpBasic();
 }
 ```
-Posting a form to the **doLogin ** path makes the authentication happens.
+Posting a form to the **doLogin** path makes the authentication happens.
