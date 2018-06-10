@@ -248,6 +248,48 @@ public class User {
     }
 }
 ```
+The enabled attribute can be used when loading users from db in our UserDetailsService implementation
+```java
+import javax.transaction.Transactional;
+import java.util.Arrays;
+import java.util.Collection;
+
+import com.baeldung.lss.persistence.UserRepository;
+import com.baeldung.lss.model.User;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.security.core.GrantedAuthority;
+import org.springframework.security.core.authority.SimpleGrantedAuthority;
+import org.springframework.security.core.userdetails.UserDetails;
+import org.springframework.security.core.userdetails.UserDetailsService;
+import org.springframework.security.core.userdetails.UsernameNotFoundException;
+import org.springframework.stereotype.Service;
+
+@Service
+@Transactional
+public class LssUserDetailsService implements UserDetailsService {
+
+    private static final String ROLE_USER = "ROLE_USER";
+
+    @Autowired
+    private UserRepository userRepository;
+
+    public UserDetails loadUserByUsername(final String email) throws UsernameNotFoundException {
+        final User user = userRepository.findByEmail(email);
+        if (user == null) {
+            throw new UsernameNotFoundException("No user found with username: " + email);
+        }
+        return new org.springframework.security.core.userdetails.User(user.getEmail(), user.getPassword(), user.getEnabled(), true, true, true, getAuthorities(ROLE_USER));
+    }
+
+    private Collection<? extends GrantedAuthority> getAuthorities(String role) {
+        return Arrays.asList(new SimpleGrantedAuthority(role));
+    }
+
+}
+```
+org.springframework.security.core.userdetails.User class is a standard spring security class. This class is provided by spring security and includes everything you need wnen defining your own users like if a user is enabled or if the account is locked vs.
+
+
 While doing registration we will store the users as enabled false and send a registration email with this code.
 ```java
     @RequestMapping(value = "user/register")
