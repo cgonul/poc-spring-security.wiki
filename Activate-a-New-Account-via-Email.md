@@ -453,6 +453,6 @@ Finally, when the user gets the email and clicks the link:
         userService.saveRegisteredUser(user);
         redirectAttributes.addFlashAttribute("message", "Your account verified successfully");
         return new ModelAndView("redirect:/login");
-}
+    }
 ```
 
