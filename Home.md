@@ -8,3 +8,4 @@ https://docs.spring.io/autorepo/docs/spring-security/current/reference/htmlsingl
  - [Building A Login Form](https://github.com/cgonul/poc-spring-security/wiki/Building-A-Login-Form)
  - [Implementing Logout](https://github.com/cgonul/poc-spring-security/wiki/Implementing-Logout)
  - [A Breakpoint For Debugging Spring Security Issues](https://github.com/cgonul/poc-spring-security/wiki/A-Breakpoint-For-Debugging-Spring-Security-Issues)
+ - [Authentication using Real Users](https://github.com/cgonul/poc-spring-security/wiki/Authentication-using-Real-Users)
