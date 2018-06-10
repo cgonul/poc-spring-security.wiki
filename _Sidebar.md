@@ -5,3 +5,4 @@
  - [Implementing Logout](https://github.com/cgonul/poc-spring-security/wiki/Implementing-Logout)
  - [A Breakpoint For Debugging Spring Security Issues](https://github.com/cgonul/poc-spring-security/wiki/A-Breakpoint-For-Debugging-Spring-Security-Issues)
  - [Authentication using Real Users](https://github.com/cgonul/poc-spring-security/wiki/Authentication-using-Real-Users)
+ - [Activate a New Account via Email](https://github.com/cgonul/poc-spring-security/wiki/Activate-a-New-Account-via-Email)
