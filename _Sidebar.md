@@ -6,3 +6,4 @@
  - [A Breakpoint For Debugging Spring Security Issues](https://github.com/cgonul/poc-spring-security/wiki/A-Breakpoint-For-Debugging-Spring-Security-Issues)
  - [Authentication using Real Users](https://github.com/cgonul/poc-spring-security/wiki/Authentication-using-Real-Users)
  - [Activate a New Account via Email](https://github.com/cgonul/poc-spring-security/wiki/Activate-a-New-Account-via-Email)
+ - [Deal with “I forgot my password”](https://github.com/cgonul/poc-spring-security/wiki/Deal-with-%E2%80%9CI-forgot-my-password%E2%80%9D)
