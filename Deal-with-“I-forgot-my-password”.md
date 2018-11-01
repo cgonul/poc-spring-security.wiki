@@ -1,3 +1,10 @@
+The flow of dealing with forgetting the password is as follows:
+ 1. User clicks a link for resetting a password. A new form opens and the user enters his/her email correctly.
+ 2. If the user enters his/her email correctly (If we can find this email in the user store), we will persist a password reset token with an expiry date and with the username and token.
+ 3. We will create two endpoints. The first is for showing change password page and the second is for resetting the password.
+ 4. In the first endpoint, if the password reset token is valid, we will create a temporary security context and use this context for resetting the new password.
+ 5. In the second enpoint, with the right security context we change the password. 
+
 We need another entity named PasswordResetToken for handling resetting passwords.
 ```java
 import java.util.Calendar;
